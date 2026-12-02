@@ -56,6 +56,14 @@
 
 .goal-celebration{position:fixed;inset:0;z-index:35;display:grid;place-items:center;padding:25px 0;background:radial-gradient(ellipse at center,#43645d66,transparent 65%),#0c1526f5}.applause-stage{position:relative;width:290px;height:330px;max-width:100vw}.applause-face{position:absolute;top:8px;left:45px;width:200px;height:220px;border-radius:48% 48% 45% 45%;overflow:hidden;border:3px solid #b68a9e;box-shadow:0 0 45px #c791ad33}.applause-face img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 25%}.applause-defs{position:absolute;overflow:hidden}.applause-hand{position:absolute;width:106px;height:135px;bottom:13px;filter:drop-shadow(0 6px 10px #0004);transform-origin:50% 100%}.applause-hand svg{width:100%;height:100%;overflow:visible}.hand-left{left:29px;animation:clap-left .6s ease-in-out infinite}.hand-right{right:29px;animation:clap-right .6s ease-in-out infinite}.hand-right svg{transform:scaleX(-1)}.clap-sparks{position:absolute;bottom:145px;left:0;right:0;text-align:center;color:#e3be94;font-size:27px;letter-spacing:8px;animation:clap-spark .6s infinite}@keyframes clap-left{0%,100%{transform:translateX(-12px) rotate(-14deg)}45%,60%{transform:translateX(25px) rotate(9deg)}}@keyframes clap-right{0%,100%{transform:translateX(12px) rotate(14deg)}45%,60%{transform:translateX(-25px) rotate(-9deg)}}@keyframes clap-spark{0%,100%{opacity:0;transform:scale(.8)}45%,60%{opacity:1;transform:scale(1.15)}}@keyframes applause-appear{from{opacity:0;transform:scale(.8)}to{opacity:1;transform:scale(1)}}@media(prefers-reduced-motion:reduce){.goal-celebration,.applause-hand,.clap-sparks{animation:none}}
 
+
+body{background:#330b16}.screen:before{background:radial-gradient(ellipse at 12% 15%,#a33f4d66,transparent 60%),radial-gradient(ellipse at 90% 70%,#9e405944,transparent 65%),linear-gradient(145deg,#5a1325,#260b18)}.lock-card{background:#511d2be8;border-color:#edafb533}.primary{background:linear-gradient(120deg,#d9a6af,#ead1b7);color:#4b1b30}.music{background:#6c2940ed}.music[aria-pressed=true]{background:#a85368}.count-number{color:#efc1c9;text-shadow:0 0 70px #e690a766}.count-caption,.muted{color:#e3bfc8}#christmas:before{background:radial-gradient(ellipse at center,#7b283c99,transparent 70%),#3b0b18}.lights-out#christmas:before{opacity:.38}.goal-celebration{background:radial-gradient(ellipse at center,#85415355,transparent 65%),#330d1af5}.runner-track{background:linear-gradient(transparent,#330b1644)}.tree-lit .tree-core{filter:brightness(1.3) drop-shadow(0 0 35px #8bff9a66)}.tree-lit .tree-aura{opacity:1;animation:tree-radiance 2s ease-in-out infinite}.tree-lit .tree-lamps{filter:drop-shadow(0 0 6px #ffd978) drop-shadow(0 0 13px #ffca64)}.tree-lit .lights,.tree-lit .lights.other{animation:bright-fairies 2s ease-in-out infinite}.tree-lit .lights.other{animation-delay:-1s}.tree-lit .tree-star{filter:brightness(1.9) drop-shadow(0 0 26px #ffe5a5)}.tree-art .santa{display:none}.gift{--gift:#dca7b4}.read-modal{background:linear-gradient(145deg,#ecd1d3,#dac6b4);color:#4c2939}.read-modal h2{color:#8b3b55}.next-gift{background:#9b4d65;border-color:#edbdc7;color:#fff3e3}.modal-layer{background:#260913e6}.delivered-gift svg{filter:drop-shadow(0 8px 10px #1f041944)}
+.delivery-layer{position:fixed;inset:0;z-index:28;pointer-events:none;overflow:hidden;--gift:#e6b1c2}.delivery-layer::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 50% 50%,#e4aa7750,transparent 58%);opacity:0;transition:opacity .6s}.delivery-layer.offering::before{opacity:1}.delivery-sleigh{position:absolute;width:min(80vw,380px);left:50%;top:30%;opacity:0;filter:drop-shadow(0 10px 18px #21051855)}.delivery-sleigh svg{width:100%;height:auto}.fly-in .delivery-sleigh{opacity:1;animation:sleigh-descend 1.8s cubic-bezier(.2,.6,.4,1) both}.santa-carrier{position:absolute;left:50%;top:49%;width:min(65vw,250px);height:min(82vw,315px);opacity:0;transform:translate(-50%,-50%) scale(.28);filter:drop-shadow(0 12px 25px #18041066)}.carrier-body{display:block;width:100%;height:100%;overflow:visible}.delivered-gift{position:absolute;left:50%;top:49%;transform:translateX(-50%);width:56%;height:48%;padding:0;border:0;background:none;color:var(--gift);pointer-events:none}.delivered-gift svg{width:100%;height:100%;overflow:visible}.delivery-hand{position:absolute;left:50%;bottom:-30px;translate:-50% 0;font-size:33px;animation:point 1s infinite alternate;opacity:0}.offering .delivered-gift{pointer-events:auto;cursor:pointer}.offering .delivery-hand{opacity:1}.incoming .santa-carrier{opacity:1;animation:santa-approach 1.9s cubic-bezier(.16,.7,.3,1) both}.going-back .santa-carrier{opacity:1;animation:santa-return 1.4s ease-in-out both}.collecting .santa-carrier{opacity:1;transform:translate(-50%,-30%) scale(.28);animation:santa-pickup .4s ease-in-out both}.offering .santa-carrier{opacity:1;transform:translate(-50%,-50%) scale(1);animation:santa-happy 2s ease-in-out infinite}.going-back .carrier-body,.incoming .carrier-body{animation:santa-run .2s ease-in-out infinite alternate}.fly-in .santa-carrier{opacity:0}.gift-progress{color:#e5aebc}.scene-note{color:#c994a6}.photo-credit{color:#9a697d}
+@keyframes bright-fairies{0%,100%{opacity:.55;filter:drop-shadow(0 0 4px #ffd67d)}50%{opacity:1;filter:drop-shadow(0 0 13px #ffe7a9)}}@keyframes tree-radiance{0%,100%{opacity:.55}50%{opacity:1}}@keyframes sleigh-descend{0%{transform:translate(-125%,-180%) rotate(-14deg) scale(.3);opacity:0}12%{opacity:1}80%{opacity:1}100%{transform:translate(-50%,45%) rotate(0deg) scale(.65);opacity:0}}@keyframes santa-approach{0%{transform:translate(-50%,-30%) scale(.28)}35%{transform:translate(-55%,-39%) scale(.5) rotate(-5deg)}65%{transform:translate(-45%,-44%) scale(.76) rotate(4deg)}100%{transform:translate(-50%,-50%) scale(1)}}@keyframes santa-return{0%{transform:translate(-50%,-50%) scale(1)}40%{transform:translate(-20%,-40%) scale(.7) rotate(5deg)}100%{transform:translate(-50%,-30%) scale(.28)}}@keyframes santa-pickup{50%{transform:translate(-50%,-20%) scale(.28) rotate(12deg)}}@keyframes santa-run{to{translate:0 -5px;rotate:3deg}}@keyframes santa-happy{50%{translate:0 -5px}}
+@media(prefers-reduced-motion:reduce){.delivery-sleigh,.santa-carrier,.carrier-body,.tree-lit .lights,.tree-lit .lights.other,.tree-lit .tree-aura{animation:none!important}.fly-in .delivery-sleigh{transform:translate(-50%,45%) scale(.65)}.incoming .santa-carrier,.offering .santa-carrier{transform:translate(-50%,-50%) scale(1);opacity:1}}
+
+
+.gift.picked{opacity:.25;transform:scale(.8)}
 </style></head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute;overflow:hidden" aria-hidden="true"><defs>
@@ -78,6 +86,40 @@
 <div class="applause-hand hand-left"><svg viewBox="0 0 110 140" aria-hidden="true"><use href="#clapping-palm"/></svg></div>
 <div class="applause-hand hand-right"><svg viewBox="0 0 110 140" aria-hidden="true"><use href="#clapping-palm"/></svg></div>
 <div class="clap-sparks" aria-hidden="true">✧ ♡ ✧</div></div></section>
+<audio id="christmas-music" src="noel-music.m4a" preload="metadata" loop playsinline></audio>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute;overflow:hidden" aria-hidden="true"><defs>
+<symbol id="round-santa" viewBox="0 0 200 250">
+<ellipse cx="74" cy="237" rx="26" ry="11" fill="#352733"/><ellipse cx="129" cy="237" rx="26" ry="11" fill="#352733"/>
+<ellipse cx="100" cy="174" rx="64" ry="62" fill="#b5344c"/><ellipse cx="100" cy="167" rx="49" ry="47" fill="#c94156"/>
+<path d="M45 194q55 18 110 0" fill="none" stroke="#4a2738" stroke-width="13"/><rect x="86" y="189" width="28" height="21" rx="5" fill="none" stroke="#e9bc75" stroke-width="6"/>
+<path d="M43 209q56 23 113 0" fill="none" stroke="#f4e7d8" stroke-width="15" stroke-linecap="round"/>
+<path d="M55 141Q19 146 22 180l29 8M146 141q33 3 32 39l-27 8" fill="none" stroke="#b5344c" stroke-width="25" stroke-linecap="round"/><circle cx="49" cy="183" r="14" fill="#f4e7d8"/><circle cx="151" cy="183" r="14" fill="#f4e7d8"/>
+<circle cx="100" cy="82" r="51" fill="#f0d3b5"/><ellipse cx="53" cy="88" rx="9" ry="13" fill="#edc7ab"/><ellipse cx="147" cy="88" rx="9" ry="13" fill="#edc7ab"/>
+<path d="M54 89Q47 155 100 151q53 3 47-62-14 14-26 13-21 20-42 0-13 1-25-13" fill="#f4eadc"/>
+<ellipse cx="76" cy="84" rx="4" ry="5" fill="#49313b"/><ellipse cx="124" cy="84" rx="4" ry="5" fill="#49313b"/>
+<path d="M68 72q8-7 16-1m32 0q8-6 16 1" fill="none" stroke="#f4eadc" stroke-width="6" stroke-linecap="round"/>
+<g fill="#db8e94" opacity=".65"><ellipse cx="65" cy="96" rx="11" ry="7"/><ellipse cx="135" cy="96" rx="11" ry="7"/></g><ellipse cx="100" cy="96" rx="10" ry="8" fill="#e7ad9c"/>
+<path d="M100 104q-19-12-30 3 11 14 30 2 19 12 30-2-11-15-30-3" fill="#fff2e4"/><path d="M92 118q8 10 16 0" fill="#a54d5c"/>
+<path d="M49 52Q61-8 117 14q31 7 39 35-28-25-51-9L79 60" fill="#be354d"/><path d="M50 57q50-18 100 0" fill="none" stroke="#f4eadc" stroke-width="18" stroke-linecap="round"/><circle cx="159" cy="47" r="14" fill="#f4eadc"/>
+</symbol>
+<symbol id="round-sleigh" viewBox="0 0 350 170">
+<path d="M128 118q60 13 111-20" fill="none" stroke="#e9c39a" stroke-width="2"/>
+<use href="#round-santa" x="37" y="9" width="90" height="130"/>
+<path d="M28 126q55 18 102-7l13-22q13 48-47 51H49z" fill="#bb5270" stroke="#e3a9ae" stroke-width="2"/><path d="M25 152q48 18 113-3 16-5 17-20" fill="none" stroke="#dbb779" stroke-width="4" stroke-linecap="round"/>
+<g fill="#bb9577"><ellipse cx="259" cy="101" rx="34" ry="19"/><path d="M278 98q11-15 11-35l15 5q-4 29-15 40"/><ellipse cx="303" cy="60" rx="20" ry="14"/><ellipse cx="323" cy="65" rx="10" ry="7"/>
+<path d="M232 99q-13-12-21-1" fill="none" stroke="#bb9577" stroke-width="7" stroke-linecap="round"/>
+<path d="m240 111-14 27-20 10m47-33 4 25 16 10m-2-39 16 24 20 4m-26-29 16 12 17-3" fill="none" stroke="#bb9577" stroke-width="6" stroke-linecap="round"/>
+<path d="M295 49q-16-15-19-8 0 9 16 16m18-12q8-16 13-10 3 10-9 17"/>
+</g>
+<path d="m295 48-5-25m3 13-12-6m11 1 6-11m10 28 7-27m-4 14 12-9m-10 1-3-10" fill="none" stroke="#d3af89" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="310" cy="59" r="3" fill="#413039"/><circle cx="330" cy="66" r="5" fill="#d77886"/><ellipse cx="299" cy="69" rx="6" ry="3" fill="#d88e8d"/><path d="m286 85 14 6" stroke="#a8334c" stroke-width="8"/><circle cx="295" cy="96" r="4" fill="#e6bc76"/>
+</symbol>
+</defs></svg>
+<div id="delivery-layer" class="delivery-layer" hidden>
+<div class="delivery-sleigh" aria-hidden="true"><svg viewBox="0 0 350 170"><use href="#round-sleigh"/></svg></div>
+<div class="santa-carrier" id="santa-carrier"><svg class="carrier-body" viewBox="0 0 200 250" role="img" aria-label="Ông già Noel tròn tròn đang mang quà"><use href="#round-santa"/></svg><button id="delivered-gift" class="delivered-gift" type="button" aria-label="Mở hộp quà ông già Noel mang tới" disabled><svg viewBox="0 0 100 110" aria-hidden="true"><use href="#present"/></svg><span class="delivery-hand" aria-hidden="true">👆</span></button></div>
+</div>
+
 <main>
 <section id="lock" class="screen center" aria-labelledby="lock-title"><div class="lock-card"><div class="eyebrow">A CHRISTMAS SECRET</div><div class="lock-heart" aria-hidden="true">♡</div><h1 id="lock-title">Một bí mật nhỏ,<br>dành riêng cho anh.</h1><p class="muted">Nhập mật khẩu để bước vào<br>mùa Giáng sinh của hai đứa mình.</p><form id="unlock-form"><label for="password" class="muted">Mật khẩu của chúng mình</label><input id="password" type="password" inputmode="text" autocomplete="off" placeholder="•• / •• / ••••" required aria-describedby="password-error"><button type="submit" class="primary">Bước vào mùa yêu thương ♡</button><p id="password-error" class="error" role="status"></p></form></div></section>
 <section id="football" class="screen center" hidden aria-labelledby="game-title"><div class="pitch-wrap"><div class="eyebrow">ONE SHOT · ONE LITTLE SURPRISE</div><h1 id="game-title">Một cú sút cho zàng húi!</h1><p class="muted">Chạm vào quả bóng để sút cùng Ronaldo nhé.</p><div class="pitch" id="pitch"><div class="goal" role="img" aria-label="Khung thành bóng đá"></div><div class="game-player"><svg role="img" aria-label="Ronaldo mặc trang phục Giáng sinh, áo số 7"><use href="#ronaldo"/></svg></div><button id="shoot" class="ball" aria-label="Sút bóng vào khung thành"><svg viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="28" fill="#fff5eb" stroke="#dbbfd4" stroke-width="2"/><path d="M30 17l13 10-5 15H22l-5-15zM8 14l9 2 1-10M52 14l-9 2-1-10M4 36l10 5 1 12M56 36l-10 5-1 12M24 57l6-9 6 9" fill="#49394f"/><path d="M30 17V2M17 27 4 23M22 42l-9 10M38 42l9 10M43 27l13-4" stroke="#49394f" stroke-width="2"/></svg></button><span class="kick-hint" aria-hidden="true">👆</span></div><p id="goal-status" class="goal-status" role="status"></p></div></section>
@@ -86,9 +128,9 @@
 <svg class="tree-art" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 640" role="img" aria-labelledby="new-tree-title new-tree-desc">
 <title id="new-tree-title">Cây thông Noel dễ thương sáng trong đêm</title><desc id="new-tree-desc">Cây thông có tán mềm tròn, nơ hồng, quả châu và dây đèn vàng, Santa cưỡi tuần lộc thanh mảnh bay phía sau.</desc>
 <defs>
-<linearGradient id="fir" x1="0" x2="1" y2="1"><stop stop-color="#426f60"/><stop offset=".5" stop-color="#274c44"/><stop offset="1" stop-color="#163b38"/></linearGradient>
+<linearGradient id="fir" x1="0" x2="1" y2="1"><stop stop-color="#3e9661"/><stop offset=".5" stop-color="#176141"/><stop offset="1" stop-color="#0b3d2b"/></linearGradient>
 <linearGradient id="fir-edge" x2="0" y2="1"><stop stop-color="#76a28a"/><stop offset="1" stop-color="#365f53"/></linearGradient>
-<radialGradient id="tree-halo"><stop stop-color="#ebce8155"/><stop offset=".55" stop-color="#90cba919"/><stop offset="1" stop-color="#b2dcba00"/></radialGradient>
+<radialGradient id="tree-halo"><stop stop-color="#ffcf7caa"/><stop offset=".55" stop-color="#89d8a64d"/><stop offset="1" stop-color="#b2dcba00"/></radialGradient>
 <g id="soft-bow" fill="#b78096" stroke="#d6a5b5" stroke-width="1"><path d="M0 0C-30-28-29 13 0 0 29 13 30-28 0 0"/><path d="M-4 2l-9 22 9-4 4 3L6 2"/><ellipse rx="5" ry="6" fill="#e4b3bf"/></g>
 <g id="soft-ornament"><path d="M0-13v5" stroke="#bda16f" stroke-width="2"/><ellipse ry="11" rx="10" fill="currentColor"/><ellipse cx="-3" cy="-4" rx="2" ry="3" fill="#f6e4dc" opacity=".45"/><path d="M-6 4q6 4 12 0" fill="none" stroke="#fff" opacity=".15"/></g>
 <g id="fairy"><circle r="7" fill="#ffdc8c" opacity=".15"/><circle r="3" fill="#ffe7a5"/><circle r="1.2" fill="#fff6d1"/></g>
@@ -162,15 +204,19 @@ const wishes = [
 ];
 const $ = id => document.getElementById(id);
 const musicButton=$('music'), musicStatus=$('music-status');
-let audioContext=null,repeatTimer=null;
-const notes={C:523.25,D:587.33,E:659.25,F:698.46,G:783.99};
-const melody=[['E',1],['E',1],['E',2],['E',1],['E',1],['E',2],['E',1],['G',1],['C',1.5],['D',.5],['E',4],['F',1],['F',1],['F',1.5],['F',.5],['F',1],['E',1],['E',1],['E',.5],['E',.5],['E',1],['D',1],['D',1],['E',1],['D',2],['G',2],['E',1],['E',1],['E',2],['E',1],['E',1],['E',2],['E',1],['G',1],['C',1.5],['D',.5],['E',4],['F',1],['F',1],['F',1],['F',1],['F',1],['E',1],['E',1],['E',.5],['E',.5],['G',1],['G',1],['F',1],['D',1],['C',4]];
-function musicState(){const on=!!audioContext;musicButton.setAttribute('aria-pressed',String(on));musicButton.setAttribute('aria-label',on?'Tắt nhạc Giáng sinh':'Bật nhạc Giáng sinh');musicButton.textContent=on?'♫':'♪';}
-function playMelody(context){let start=context.currentTime+.08;for(const [note,beats] of melody){const duration=beats*.34,osc=context.createOscillator(),gain=context.createGain();osc.type='sine';osc.frequency.value=notes[note];gain.gain.setValueAtTime(0,start);gain.gain.linearRampToValueAtTime(.1,start+.02);gain.gain.exponentialRampToValueAtTime(.001,start+duration*.96);osc.connect(gain);gain.connect(context.destination);osc.start(start);osc.stop(start+duration);osc.onended=()=>{osc.disconnect();gain.disconnect()};start+=duration;}repeatTimer=setTimeout(()=>{if(audioContext===context)playMelody(context)},(start-context.currentTime+1.4)*1000);}
-async function toggleMusic(){if(musicButton.disabled)return;musicButton.disabled=true;musicStatus.textContent='';try{if(audioContext){clearTimeout(repeatTimer);const old=audioContext;audioContext=null;await old.close()}else{const Audio=window.AudioContext||window.webkitAudioContext;if(!Audio){musicStatus.textContent='Bạn thử trình duyệt khác để nghe nhạc nhé.';return}audioContext=new Audio();await audioContext.resume();playMelody(audioContext)}}catch(error){clearTimeout(repeatTimer);const failed=audioContext;audioContext=null;if(failed&&failed.state!=='closed')await failed.close().catch(()=>{});musicStatus.textContent='Chạm nốt nhạc để thử phát lại nhé.'}finally{musicState();musicButton.disabled=false}}
+const music=$('christmas-music');music.volume=.65;
+function musicState(){const on=!music.paused;musicButton.setAttribute('aria-pressed',String(on));musicButton.setAttribute('aria-label',on?'Tắt nhạc Giáng sinh':'Bật nhạc Giáng sinh');musicButton.textContent=on?'♫':'♪';}
+async function toggleMusic(){
+ if(musicButton.disabled)return;musicButton.disabled=true;musicStatus.textContent='';
+ try{if(music.paused){await music.play()}else{music.pause()}}
+ catch(error){musicStatus.textContent='Chạm nốt nhạc để phát nhạc nhé.'}
+ finally{musicState();musicButton.disabled=false}
+}
+for(const event of ['play','pause','ended'])music.addEventListener(event,musicState);
+music.addEventListener('error',()=>{musicStatus.textContent='Nhạc chưa tải được, bạn thử tải lại trang nhé.';musicState()});
 musicButton.addEventListener('click',toggleMusic);
 function showScreen(id){$('runner-track').hidden=true;for(const screen of document.querySelectorAll('.screen'))screen.hidden=screen.id!==id;window.scrollTo(0,0);}
-$('unlock-form').addEventListener('submit',event=>{event.preventDefault();const entered=$('password').value.trim();if(!/^(?:0?2)\/(?:0?2)\/2007$/.test(entered)){$('password-error').textContent='Chưa đúng rồi, thử lại bí mật của chúng mình nha ♡';$('password').setAttribute('aria-invalid','true');return}$('password-error').textContent='';$('password').removeAttribute('aria-invalid');showScreen('football');$('shoot').focus({preventScroll:true});if(!audioContext)toggleMusic();});
+$('unlock-form').addEventListener('submit',event=>{event.preventDefault();const entered=$('password').value.trim();if(!/^(?:0?2)\/(?:0?2)\/2007$/.test(entered)){$('password-error').textContent='Chưa đúng rồi, thử lại bí mật của chúng mình nha ♡';$('password').setAttribute('aria-invalid','true');return}$('password-error').textContent='';$('password').removeAttribute('aria-invalid');showScreen('football');$('shoot').focus({preventScroll:true});if(music.paused)toggleMusic();});
 let shot=false;
 function revealChristmas(){
  showScreen('christmas');
@@ -181,9 +227,8 @@ function revealChristmas(){
  setTimeout(()=>tree.classList.add('tree-lit'),3100);
  setTimeout(()=>{
   tree.classList.add('ready');
-  for(const gift of document.querySelectorAll('.gift'))gift.disabled=false;
   $('runner-track').hidden=false;
-  openGift(0);
+  deliverGift(0,true);
  },5800);
 }
 $('shoot').addEventListener('click',()=>{
@@ -198,12 +243,31 @@ $('shoot').addEventListener('click',()=>{
     number++;
     if(number<=3){$('count').textContent=number}
     else{clearInterval(timer);revealChristmas()}
-   },10000/3);
-  },3000);
+   },6000/3);
+  },7000);
  },850);
 });
-const seen=new Set();let lastGift=null,currentGift=0;
+const seen=new Set();let lastGift=null,currentGift=0,deliveryBusy=false;
 const giftButtons=Array.from(document.querySelectorAll('.gift'));
+const giftColors=['#e6b1c2','#a9c9ae','#e5bd82','#c0afdb','#d9a69d'];
+function giftColor(index){$('delivery-layer').style.setProperty('--gift',giftColors[index]);}
+function deliverGift(index,first=false){
+ if(deliveryBusy||index<0||index>=wishes.length)return;
+ deliveryBusy=true;$('letter').hidden=true;$('runner-track').hidden=true;
+ const layer=$('delivery-layer');layer.hidden=false;
+ $('delivered-gift').disabled=true;
+ for(const gift of giftButtons)gift.disabled=true;
+ function incoming(){giftButtons[index].classList.add('picked');layer.className='delivery-layer incoming'}
+ function ready(){currentGift=index;layer.className='delivery-layer offering';deliveryBusy=false;$('delivered-gift').disabled=false;for(const gift of giftButtons)gift.disabled=false;$('delivered-gift').focus({preventScroll:true});}
+ if(first){
+  giftColor(index);layer.className='delivery-layer fly-in';
+  setTimeout(incoming,1800);setTimeout(ready,3700);
+ }else{
+  layer.className='delivery-layer going-back';
+  setTimeout(()=>{giftColor(index);layer.className='delivery-layer collecting'},1400);
+  setTimeout(incoming,1800);setTimeout(ready,3700);
+ }
+}
 function openGift(index){
  currentGift=index;lastGift=giftButtons[index];
  $('letter-title').textContent=wishes[index].title;$('letter-text').textContent=wishes[index].text;
@@ -211,12 +275,13 @@ function openGift(index){
  $('gift-progress').textContent='♥'.repeat(seen.size)+'♡'.repeat(5-seen.size);
  $('gift-progress').setAttribute('aria-label',`Đã xem ${seen.size} trên 5 hộp quà`);
  $('next-gift').hidden=index===wishes.length-1;
- $('letter').hidden=false;document.querySelector('.read-modal').scrollTop=0;
+ $('delivery-layer').hidden=true;$('runner-track').hidden=false;$('letter').hidden=false;document.querySelector('.read-modal').scrollTop=0;
  $('close-letter').focus({preventScroll:true});
 }
-for(const gift of giftButtons)gift.addEventListener('click',()=>openGift(Number(gift.dataset.gift)));
-$('next-gift').addEventListener('click',()=>{if(currentGift<wishes.length-1)openGift(currentGift+1)});
-function closeLetter(){$('letter').hidden=true;if(lastGift)lastGift.focus({preventScroll:true});}
+for(const gift of giftButtons)gift.addEventListener('click',()=>deliverGift(Number(gift.dataset.gift)));
+$('delivered-gift').addEventListener('click',()=>{if(!deliveryBusy)openGift(currentGift)});
+$('next-gift').addEventListener('click',()=>{if(currentGift<wishes.length-1)deliverGift(currentGift+1)});
+function closeLetter(){$('letter').hidden=true;$('runner-track').hidden=true;$('delivery-layer').hidden=false;$('delivery-layer').className='delivery-layer offering';$('delivered-gift').focus({preventScroll:true});}
 $('close-letter').addEventListener('click',closeLetter);
 $('letter').addEventListener('click',event=>{if(event.target===$('letter'))closeLetter()});
 document.addEventListener('keydown',event=>{
